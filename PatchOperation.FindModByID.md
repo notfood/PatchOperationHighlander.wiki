@@ -1,4 +1,4 @@
-Just like its vanilla PatchOperationFindMod counterpart, executes the PatchOperation in `match` if found otherwise `nomatch`.
+Just like its vanilla PatchOperationFindMod counterpart, executes the PatchOperation in `match` if found otherwise `nomatch`. Optionally set `<all>True</all>` to only execute when the whole list matches.
 
 #### Examples:
 
@@ -46,5 +46,22 @@ Same as above but with Context.
       </nomatch>
     </li>
   </operations>
+</Operation>
+```
+
+Match multiple mods.
+```xml
+<Operation Class="PatchOperation.FindModByID">
+  <all>True</all>
+  <mods>
+    <li>ccl.patchoperation.highlander</li>
+    <li>ccl.alienraces</li>
+  </mods>
+  <match Class="PatchOperation.LogText">
+    <value>Matched them all</value>
+  </match>
+  <nomatch Class="PatchOperation.LogText">
+    <value>One or more are missing</value>
+  </nomatch>
 </Operation>
 ```
