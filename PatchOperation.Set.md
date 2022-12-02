@@ -3,7 +3,7 @@ Given a xpath, add or replace child elements. Useful to change a single element 
 
 Replace `deconstructible` and `claimable` in the `building` of `NonDeconstructibleAncientBuildingBase`:
 ```xml
-<Operation Class="PatchOperation.LogText">
+<Operation Class="PatchOperation.Set">
   <xpath>/Defs/ThingDef[@Name="NonDeconstructibleAncientBuildingBase"]/building</xpath>
   <value>
     <deconstructible>true</deconstructible>
